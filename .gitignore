@@ -111,3 +111,9 @@ tests/test_notebook.ipynb
 # Packaging
 pip-log.txt
 pip-delete-this-directory.txt
+# --- Private configuration ---
+context7.json
+
+# --- Databases required by the deployed app ---
+!stock_data.db
+!stock_1h.db

@@ -1,9 +1,11 @@
+streamlit
 pandas>=2.2.1
 requests>=2.31.0
 bs4==0.0.2
+vnstock>=4.0.4
 vnai>=2.4.8
-openpyxl==3.1.2
-vnstock_ezchart>=0.0.3
+openpyxl>=3.1.5
+vnstock_ezchart>=1.0.1
 fake_useragent==1.5.1
 cryptography==42.0.5
 psutil==6.0.0
